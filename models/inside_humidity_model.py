@@ -10,7 +10,7 @@ from dataclasses import dataclass
 #utan dataclass hade jag behövt skriva(self) samt stoppa in värdena. då hade jag även behövt att börja med self. framför varje attribut
 class InsideHumidityModel:
     device_id: str
-    measurment_type: str
+    measurement_type: str
     location: str
     value: float
     unit: str

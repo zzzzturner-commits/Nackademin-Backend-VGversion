@@ -1,17 +1,17 @@
-#from models.create_inside_humidity_dto import CreateInsideHumidityDto
+from models.create_inside_humidity_dto import CreateInsideHumidityDto
 from models.inside_humidity_model import InsideHumidityModel
 
 # Giltig mätning
-#measurement = CreateInsideHumidityDto(
-#    deviceId="humidity-inside-01",
-#    type="humidity",
-#    location="inside",
-#    value=45.5,
-#    unit="%",
-#    timestamp="2026-12-04T08:15:00"
-#)
+measurement = CreateInsideHumidityDto(
+    deviceId="humidity-inside-01",
+    type="humidity",
+    location="inside",
+    value=45.5,
+    unit="%",
+    timestamp="2026-12-04T08:15:00+01:00"
+)
 
-#print(measurement)
+print(measurement)
 
 measurement_model = InsideHumidityModel(
     device_id="humidity-inside-01",
