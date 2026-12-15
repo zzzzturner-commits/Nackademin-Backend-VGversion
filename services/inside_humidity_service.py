@@ -66,9 +66,9 @@ class InsideHumidityService:
 
         # skapar en intern model från den validerade DTO:n.
         humidity_model = InsideHumidityModel(
-            device_id = inside_humidity_dto.device_id.strip(),
-            measurement_type = inside_humidity_dto.measurement_type.strip(),
-            location = inside_humidity_dto.location.strip(),
+            device_id = inside_humidity_dto.device_id,
+            measurement_type = inside_humidity_dto.measurement_type,
+            location = inside_humidity_dto.location,
             value = inside_humidity_dto.value,
             unit = inside_humidity_dto.unit,
             timestamp = timestamp
