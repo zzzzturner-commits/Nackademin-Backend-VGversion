@@ -10,7 +10,7 @@ from services.inside_humidity_service import InsideHumidityService
 #skapar repository och service.
 # service får repository som ett beroende
 repository = InsideHumidityRepository()
-service = InsideHumidityService(InsideHumidityRepository)
+service = InsideHumidityService(repository)
 
 #skapar en router för luftfuktighetsfunktionerna
 # router används för att samla endpoints som hör till samma funktionalitet.
