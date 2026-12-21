@@ -20,7 +20,7 @@ def get_humidity_service() -> InsideHumidityService:
     # returnerar service som används av endpoints
     return service
 
-@router.post("", status_code = status.HTTP_201_Created)
+@router.post("", status_code = status.HTTP_201_CREATED)
 def save_humidity(
     humidity_dto: CreateInsideHumidityDto,
     #Fastapis dependency injection. Fastapi anropar funktionen get humidity service ock skickar service objektet till endpointen
