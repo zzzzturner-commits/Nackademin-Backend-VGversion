@@ -34,6 +34,9 @@ def api_client():
 
     #skapar en testklient som kan skicka HTTP-anrop till APIet
     client = TestClient(app)
+    
+    #testet får använda clienten
+    yield client
 
     #återställer dependency overrides efter testet. likt cancellation tokens?
     app.dependency_overrides.clear()

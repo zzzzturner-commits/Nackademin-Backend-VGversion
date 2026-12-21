@@ -53,7 +53,7 @@ def get_latest_humidity(
     if humidity is None:
         raise HTTPException(
             status_code = status.HTTP_404_NOT_FOUND,
-            detail = "No humidity measurment found"
+            detail = "No humidity measurement found"
         )
 
     return humidity
