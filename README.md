@@ -172,7 +172,7 @@ För att köra projektets automatiserade tester används pytest:
 pytest
 ```
 
-Vid den aktuella testkörningen passerade samtliga 59 tester. 
+Vid den senaste fullständiga testkörningen passerade samtliga 59 testfall. Resultatet visar att de automatiserade testerna godkändes vid denna körning.
 
 ## API-endpoints och användning
 
@@ -292,3 +292,15 @@ Testresultat och spårbarhet mellan krav och testfall dokumenteras i en separat 
 Dokumentationen innehåller krav- och testmatris, manuell testlogg, automatiserad testlogg och testöversikt.
 
 Syftet är att tydliggöra vilka krav som verifieras, hur de testas och vilket resultat testningen ger.
+
+## Begränsningar och vidareutveckling
+
+Applikationen är utvecklad för att hantera luftfuktighetsmätningar inomhus och är avgränsad till detta mätområde.
+
+Lagringen sker i minnet via ett in-memory Repository. Det innebär att registrerade mätningar inte finns kvar efter att applikationen avslutats eller startats om. Projektet innehåller inte heller någon databas, permanent lagring eller dashboard.
+
+Möjliga vidareutvecklingar är exempelvis:
+- Införa en databas för permanent lagring av mätdata.
+- Utöka API:et med fler mätområden.
+- Implementera funktionalitet för att hämta historiska mätningar.
+- Utveckla en dashboard för visualisering av mätdata.
