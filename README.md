@@ -69,7 +69,7 @@ enskild-inlamning/
 │   ├── inside_humidity_model.py
 │   └── result_status_http.py
 │
-├── repositories/
+├── repositorys/
 │   └── inside_humidity_repository.py
 │
 ├── services/
