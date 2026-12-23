@@ -1,3 +1,0 @@
-Även fast det kanske blir dubbelvalidering med viss validering i service kommer jag att lägga till den. 
-Kan vara så att vi behöver kalla på servicen enskilt så då kan det ara bra att även ha validering där med.
-för att testa service valideringen kan en speciell dto skapas vid sidan av.
